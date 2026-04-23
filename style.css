@@ -1102,44 +1102,117 @@ footer p {
 @media (max-width: 768px) {
     .nav-links {
         position: fixed;
-        top: 65px;
+        top: 0;
         left: -100%;
         width: 100%;
-        height: calc(100vh - 65px);
+        height: 100vh;
         background: var(--bg-primary);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
         flex-direction: column;
         align-items: center;
-        justify-content: flex-start;
-        padding-top: 50px;
-        gap: 20px;
-        transition: left 0.3s ease;
+        justify-content: center;
+        gap: 30px;
+        transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 999;
     }
     .nav-links.active { left: 0; }
-    .hamburger { display: block; }
+    .nav-links a {
+        font-size: 1.3rem;
+        padding: 10px 20px;
+    }
+    .hamburger {
+        display: block;
+        z-index: 1001;
+    }
 
+    .hero { min-height: 100vh; padding: 80px 20px 40px; }
     .hero h1 { font-size: 2.2rem; }
-    .hero h2 { font-size: 1.2rem; }
-    .hero-buttons { flex-direction: column; align-items: center; }
+    .hero h2 { font-size: 1.1rem; min-height: 2rem; }
+    .hero-badge { font-size: 0.8rem; padding: 6px 16px; }
+    .tagline { font-size: 1rem; margin-bottom: 30px; }
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        width: 100%;
+    }
+    .hero-buttons .btn {
+        width: 80%;
+        justify-content: center;
+        padding: 16px 24px;
+    }
     .hero-scroll-indicator { display: none; }
 
-    .about-stats { grid-template-columns: repeat(3, 1fr); gap: 15px; }
-    .stat-card { padding: 20px 15px; }
-    .stat-number { font-size: 2rem; }
+    .about-text { font-size: 1rem; }
+    .about-stats { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .stat-card { padding: 20px 10px; border-radius: 15px; }
+    .stat-number { font-size: 1.8rem; }
+    .stat-label { font-size: 0.8rem; }
+    .stat-icon { font-size: 1.5rem; margin-bottom: 10px; }
 
-    .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .tool-card { padding: 20px 15px; }
-    .tool-icon-wrap { width: 55px; height: 55px; font-size: 1.5rem; }
+    .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .tool-card { padding: 20px 12px; border-radius: 16px; }
+    .tool-icon-wrap { width: 50px; height: 50px; font-size: 1.4rem; border-radius: 14px; }
+    .tool-card h4 { font-size: 0.95rem; }
+    .tool-card p { font-size: 0.78rem; margin-bottom: 10px; }
 
-    .skills-categories { grid-template-columns: 1fr; }
+    .skills-categories { grid-template-columns: 1fr; gap: 20px; }
+    .skill-category-card { padding: 22px; }
+    .skill-tags li { font-size: 0.82rem; padding: 5px 14px; }
 
+    .cert-card { padding: 20px; gap: 16px; }
+    .cert-icon { width: 45px; height: 45px; min-width: 45px; font-size: 1.2rem; border-radius: 12px; }
+    .cert-info h4 { font-size: 0.95rem; }
+    .cert-info p { font-size: 0.82rem; }
+
+    .projects-grid { grid-template-columns: 1fr; }
+    .project-card { border-radius: 16px; }
+    .project-img { height: 180px; }
+    .project-info { padding: 20px; }
+    .project-info h4 { font-size: 1.1rem; }
     .project-card:hover { transform: translateY(-5px); }
+    .category-title { font-size: 1.3rem; }
 
-    .section { padding: 70px 0; }
-    .section-title { font-size: 2rem; margin-bottom: 40px; }
+    .contact-form { padding: 25px; }
+    .form-group input, .form-group textarea { padding: 14px 16px; font-size: 0.9rem; }
+
+    .section { padding: 60px 0; }
+    .section-title { font-size: 1.8rem; margin-bottom: 35px; }
+
+    footer { padding: 30px 15px; }
+    .footer-links { gap: 15px; }
 }
 
 @media (max-width: 480px) {
+    .hero h1 { font-size: 1.8rem; }
+    .hero h2 { font-size: 1rem; }
+    .hero-badge { font-size: 0.75rem; }
+
+    .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .tool-card { padding: 16px 10px; }
+    .tool-icon-wrap { width: 42px; height: 42px; font-size: 1.2rem; margin-bottom: 12px; }
+    .tool-card h4 { font-size: 0.85rem; }
+    .tool-card p { font-size: 0.72rem; line-height: 1.4; }
+    .level-badge { font-size: 0.65rem; padding: 4px 10px; }
+
+    .about-stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .stat-card { padding: 15px 8px; }
+    .stat-number { font-size: 1.5rem; }
+    .stat-label { font-size: 0.7rem; }
+    .stat-icon { font-size: 1.2rem; }
+
+    .cert-card { flex-direction: column; text-align: center; padding: 20px 15px; }
+    .cert-badges { justify-content: center; }
+
+    .project-img { height: 160px; }
+
+    .section { padding: 50px 0; }
+    .container { padding: 0 15px; }
+}
+
+@media (max-width: 360px) {
+    .hero h1 { font-size: 1.5rem; }
     .tools-grid { grid-template-columns: 1fr; }
     .about-stats { grid-template-columns: 1fr; }
-    .hero h1 { font-size: 1.8rem; }
 }
