@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohd Faizan Rayeen | Data Analyst & AI Student</title>
+    <meta name="description" content="Portfolio of Mohd Faizan Rayeen — B.Tech AI Student & Aspiring Data Analyst. Expert in SQL, Excel, Tableau, Python, and Data Visualization.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Particles Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">MFR<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                <i class="fa-solid fa-sun"></i>
+            </button>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content fade-in-up">
+            <div class="hero-badge">
+                <i class="fa-solid fa-brain"></i> B.Tech AI Student
+            </div>
+            <h1>Hi, I'm <span class="highlight">Mohd Faizan Rayeen</span></h1>
+            <h2>
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor">|</span>
+            </h2>
+            <p class="tagline">Turning Raw Data into Meaningful Insights with AI & Analytics</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn"><i class="fa-solid fa-rocket"></i> View Projects</a>
+                <a href="#contact" class="btn secondary-btn"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+            </div>
+            <div class="hero-scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about section">
+        <div class="container reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a <strong>B.Tech Artificial Intelligence</strong> student with a deep passion for <strong>Data Analytics</strong> and <strong>Data Science</strong>. I love transforming raw data into compelling stories and actionable insights.</p>
+                    <p>With hands-on experience in <strong>Excel, SQL, Python, Tableau,</strong> and <strong>Power BI</strong>, I build interactive dashboards, write complex queries, and create data-driven solutions. I'm constantly expanding my skill set to bridge AI and analytics.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="stat-number" data-count="7">0</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="stat-number" data-count="10">0</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="tools section bg-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Tools & Technologies</h2>
+            <div class="tools-grid reveal">
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap sql-color">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h4>SQL</h4>
+                    <p>Advanced querying, joins, window functions, database optimization</p>
+                    <div class="tool-level">
+                        <span class="level-badge advanced">Advanced</span>
+                    </div>
+                </div>
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap excel-color">
+                        <i class="fa-solid fa-file-excel"></i>
+                    </div>
+                    <h4>Microsoft Excel</h4>
+                    <p>Dashboards, pivot tables, data cleaning, VLOOKUP, advanced formulas</p>
+                    <div class="tool-level">
+                        <span class="level-badge advanced">Advanced</span>
+                    </div>
+                </div>
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap python-color">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h4>Python</h4>
+                    <p>Data analysis, Pandas, NumPy, scripting, automation</p>
+                    <div class="tool-level">
+                        <span class="level-badge intermediate">Intermediate</span>
+                    </div>
+                </div>
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap java-color">
+                        <i class="fa-brands fa-java"></i>
+                    </div>
+                    <h4>Java</h4>
+                    <p>Object-oriented programming, data structures, algorithms</p>
+                    <div class="tool-level">
+                        <span class="level-badge intermediate">Intermediate</span>
+                    </div>
+                </div>
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap tableau-color">
+                        <i class="fa-solid fa-chart-bar"></i>
+                    </div>
+                    <h4>Tableau</h4>
+                    <p>Interactive visualizations, data storytelling, dashboards</p>
+                    <div class="tool-level">
+                        <span class="level-badge intermediate">Intermediate</span>
+                    </div>
+                </div>
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap powerbi-color">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <h4>Power BI</h4>
+                    <p>DAX, data modeling, interactive reports, KPI dashboards</p>
+                    <div class="tool-level">
+                        <span class="level-badge learning">Learning</span>
+                    </div>
+                </div>
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap sheets-color">
+                        <i class="fa-solid fa-table"></i>
+                    </div>
+                    <h4>Google Sheets</h4>
+                    <p>Collaborative analysis, formulas, charts, Apps Script</p>
+                    <div class="tool-level">
+                        <span class="level-badge intermediate">Intermediate</span>
+                    </div>
+                </div>
+                <div class="tool-card" data-tilt>
+                    <div class="tool-icon-wrap postgres-color">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <h4>PostgreSQL</h4>
+                    <p>Relational databases, complex queries, data integrity</p>
+                    <div class="tool-level">
+                        <span class="level-badge advanced">Advanced</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills section">
+        <div class="container reveal">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="skills-orbit-wrapper">
+                <div class="skills-categories">
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            <h4>Data Analysis</h4>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Data Cleaning</li>
+                            <li>Pattern Recognition</li>
+                            <li>Trend Analysis</li>
+                            <li>Statistical Analysis</li>
+                            <li>EDA</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-chart-column"></i>
+                            <h4>Data Visualization</h4>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Excel Dashboards</li>
+                            <li>Tableau Charts</li>
+                            <li>Power BI Reports</li>
+                            <li>Data Storytelling</li>
+                            <li>KPI Tracking</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-database"></i>
+                            <h4>Database & SQL</h4>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Data Querying</li>
+                            <li>SQL Joins</li>
+                            <li>Window Functions</li>
+                            <li>Database Optimization</li>
+                            <li>Relational Databases</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category-card">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h4>AI & Data Science</h4>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Artificial Intelligence</li>
+                            <li>Machine Learning</li>
+                            <li>Data Science</li>
+                            <li>Python Scripting</li>
+                            <li>Automation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="certifications section bg-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Certifications</h2>
+            <div class="cert-timeline reveal">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+                    <div class="cert-info">
+                        <h4>Google Data Analytics: Foundations</h4>
+                        <p>Data, Data, Everywhere — Google Career Certificate</p>
+                        <div class="cert-badges">
+                            <span><i class="fa-solid fa-award"></i> Google</span>
+                            <span><i class="fa-solid fa-chart-line"></i> Data Analytics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="cert-info">
+                        <h4>SQL (Basic) — HackerRank</h4>
+                        <p>Skill Certification in SQL fundamentals and basic querying</p>
+                        <div class="cert-badges">
+                            <span><i class="fa-solid fa-award"></i> HackerRank</span>
+                            <span><i class="fa-solid fa-database"></i> SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="cert-info">
+                        <h4>SQL (Intermediate) — HackerRank</h4>
+                        <p>Skill Certification covering joins, aggregation, and subqueries</p>
+                        <div class="cert-badges">
+                            <span><i class="fa-solid fa-award"></i> HackerRank</span>
+                            <span><i class="fa-solid fa-database"></i> SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="cert-info">
+                        <h4>SQL (Advanced) — HackerRank</h4>
+                        <p>Advanced certification — window functions, optimization & complex queries</p>
+                        <div class="cert-badges">
+                            <span><i class="fa-solid fa-award"></i> HackerRank</span>
+                            <span><i class="fa-solid fa-database"></i> SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="cert-info">
+                        <h4>SQL Mastery — Database Querying & Data Analysis</h4>
+                        <p>Comprehensive self-learning course covering end-to-end SQL skills</p>
+                        <div class="cert-badges">
+                            <span><i class="fa-solid fa-award"></i> Self Learning</span>
+                            <span><i class="fa-solid fa-database"></i> SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Projects</h2>
+
+            <h3 class="category-title reveal"><i class="fa-solid fa-file-excel"></i> Excel Projects</h3>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-excel">
+                        <div class="project-overlay">
+                            <span class="project-tag">Excel</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Coffee Shop Sales Dashboard</h4>
+                        <p>Analyzed sales trends, top products, and revenue patterns using Excel dashboards with dynamic pivot tables.</p>
+                        <div class="project-tools">
+                            <span>Pivot Tables</span> <span>Charts</span> <span>Dashboard</span> <span>Data Cleaning</span>
+                        </div>
+                        <a href="#" class="btn outline-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-excel">
+                        <div class="project-overlay">
+                            <span class="project-tag">Excel</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Customer Churn Analysis</h4>
+                        <p>Identified patterns behind customer churn and provided data-driven retention insights.</p>
+                        <div class="project-tools">
+                            <span>Data Cleaning</span> <span>Analysis</span> <span>Visualization</span>
+                        </div>
+                        <a href="#" class="btn outline-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-excel">
+                        <div class="project-overlay">
+                            <span class="project-tag">Excel</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Global E-Commerce Sales Analysis</h4>
+                        <p>Analyzed global sales data to identify top-performing regions, categories, and seasonal trends.</p>
+                        <div class="project-tools">
+                            <span>Visualization</span> <span>Reporting</span> <span>Dashboard</span>
+                        </div>
+                        <a href="#" class="btn outline-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="category-title reveal mt-4"><i class="fa-solid fa-database"></i> SQL Projects</h3>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-sql">
+                        <div class="project-overlay">
+                            <span class="project-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Food Delivery Analytics System</h4>
+                        <p>Analyzed customer behavior, revenue trends, and restaurant performance using advanced SQL.</p>
+                        <div class="project-tools">
+                            <span>Joins</span> <span>Window Functions</span> <span>Aggregation</span> <span>PostgreSQL</span>
+                        </div>
+                        <a href="#" class="btn outline-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-sql">
+                        <div class="project-overlay">
+                            <span class="project-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>E-Commerce Sales Analytics</h4>
+                        <p>Extracted insights on sales trends, product performance, and revenue growth using complex queries.</p>
+                        <div class="project-tools">
+                            <span>Data Querying</span> <span>Joins</span> <span>Optimization</span> <span>PostgreSQL</span>
+                        </div>
+                        <a href="#" class="btn outline-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-sql">
+                        <div class="project-overlay">
+                            <span class="project-tag">SQL</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Bank & Transaction System</h4>
+                        <p>Designed and analyzed banking data including transactions, customer accounts, and financial reports.</p>
+                        <div class="project-tools">
+                            <span>Database Design</span> <span>Queries</span> <span>Relational DB</span>
+                        </div>
+                        <a href="#" class="btn outline-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="category-title reveal mt-4"><i class="fa-solid fa-chart-pie"></i> Power BI Projects</h3>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-powerbi">
+                        <div class="project-overlay">
+                            <span class="project-tag">Power BI</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Interactive BI Dashboards</h4>
+                        <p>Currently developing interactive dashboards and data visualization projects using Power BI & DAX.</p>
+                        <div class="project-tools">
+                            <span>Power BI</span> <span>DAX</span> <span>Data Modeling</span> <span>KPI</span>
+                        </div>
+                        <a href="#" class="btn outline-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section bg-alt">
+        <div class="container reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p>email@example.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <p>linkedin.com/in/mohdfaizanrayeen</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-brands fa-github"></i>
+                        <p>github.com/mohdfaizanrayeen</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#home" class="footer-logo">MFR<span>.</span></a>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#tools">Tools</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <p>&copy; 2026 Mohd Faizan Rayeen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
