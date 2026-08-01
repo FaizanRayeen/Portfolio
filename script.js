@@ -310,3 +310,21 @@ window.addEventListener('scroll', () => {
         navbar.style.boxShadow = '';
     }
 });
+
+// =================== UNIVERSAL CROSS-DEVICE EMAIL HANDLER ===================
+const emailCard = document.getElementById('email-contact-link');
+if (emailCard) {
+    emailCard.addEventListener('click', (e) => {
+        e.preventDefault();
+        const email = 'faizanrayeen675@gmail.com';
+        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        
+        if (isMobile) {
+            // On Mobile (Android / iOS), mailto: directly launches the native Gmail / Mail App compose screen!
+            window.location.href = `mailto:${email}?subject=${encodeURIComponent("Portfolio Inquiry")}`;
+        } else {
+            // On Desktop / Laptop, open Gmail Web compose tab in browser
+            window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${email}&su=${encodeURIComponent("Portfolio Inquiry")}`, '_blank');
+        }
+    });
+}
