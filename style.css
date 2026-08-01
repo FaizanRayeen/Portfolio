@@ -548,11 +548,15 @@ ul { list-style: none; }
 .sql-color { background: rgba(56, 189, 248, 0.12); color: #38bdf8; }
 .excel-color { background: rgba(34, 197, 94, 0.12); color: #22c55e; }
 .python-color { background: rgba(250, 204, 21, 0.12); color: #facc15; }
-.java-color { background: rgba(239, 68, 68, 0.12); color: #ef4444; }
+.pandas-color { background: rgba(236, 72, 153, 0.12); color: #ec4899; }
 .tableau-color { background: rgba(99, 102, 241, 0.12); color: #6366f1; }
 .powerbi-color { background: rgba(251, 191, 36, 0.12); color: #fbbf24; }
+.matplotlib-color { background: rgba(14, 165, 233, 0.12); color: #0ea5e9; }
+.plotly-color { background: rgba(168, 85, 247, 0.12); color: #a855f7; }
+.sklearn-color { background: rgba(249, 115, 22, 0.12); color: #f97316; }
 .sheets-color { background: rgba(34, 197, 94, 0.12); color: #16a34a; }
 .postgres-color { background: rgba(59, 130, 246, 0.12); color: #3b82f6; }
+.trophy-color { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
 
 .tool-card h4 {
     font-size: 1.1rem;
